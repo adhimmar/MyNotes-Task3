@@ -79,6 +79,20 @@ The application handles three main API states:
 
 https://github.com/adhimmar/MyNotes-Task3
 
+## Screenshots
+
+### 1. My Notes Screen
+![My Notes](screenshots/01-my-notes.png)
+
+### 2. Explore Posts Screen
+![Explore Posts](screenshots/02-explore-posts.png)
+
+### 3. API Loading State
+![Loading State](screenshots/03-loading-state.png)
+
+### 4. API Error State
+![Error State](screenshots/04-error-state.png)
+
 ---
 
 Developed as part of the MainCrafts Android App Development Internship – Task 3.
