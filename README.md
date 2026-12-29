@@ -85,13 +85,13 @@ https://github.com/adhimmar/MyNotes-Task3
 ![My Notes](screenshots/01-my-notes.png)
 
 ### 2. Explore Posts Screen
-![Explore Posts](screenshots/02-explore-posts.png)
+![Explore Posts](screenshots/02-explore-posts.jpeg)
 
 ### 3. API Loading State
-![Loading State](screenshots/03-loading-state.png)
+![Loading State](screenshots/03-loading-state.jpeg)
 
 ### 4. API Error State
-![Error State](screenshots/04-error-state.png)
+![Error State](screenshots/04-error-state.jpeg)
 
 ---
 
